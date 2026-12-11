@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 15 | 9 |
+| 17 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (4)
 - [brute force](#brute-force) (2)
 - [data structures](#data-structures) (1)
 - [greedy](#greedy) (7)
@@ -30,6 +30,8 @@
 |---|---------|------------|----------|
 | 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/chetaspatel2008/codeprob/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.cpp) |
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/chetaspatel2008/codeprob/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/chetaspatel2008/codeprob/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Python 3](https://github.com/chetaspatel2008/codeprob/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.py) |
 
 ### brute force
 
