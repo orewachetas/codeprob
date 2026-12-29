@@ -1,0 +1,13 @@
+t = int(input())
+for i in range(t):
+    n = int(input())
+    arr = list(map(int, input().split())) 
+    s = set(arr)
+    e = set()
+    
+    for i in range(n):
+        for j in range(i, n):  
+            if arr[i] + arr[j] in s:
+                e.add(arr[i] + arr[j])
+                
+    print(len(e))
